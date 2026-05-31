@@ -1,0 +1,30 @@
+[user]
+  name = Akihisa Maruyama
+  email = maru.akihisa@gmail.com
+
+[core]
+  editor = nvim
+
+[color]
+  ui = auto
+
+[init]
+  defaultBranch = main
+
+[rerere]
+  enabled = true
+
+[pull]
+  rebase = true
+
+[merge]
+  conflictstyle = zdiff3
+
+[alias]
+  st = status
+  co = checkout
+  br = branch
+  ci = commit
+  sw = switch
+  
+
