@@ -1,0 +1,11 @@
+alias ls='eza --icons -F'
+alias la='eza -A --icons -F'
+alias ll='eza -l --icons -h'
+alias lla='eza -la --icons -h'
+alias lt='eza --tree --icons'
+
+alias nv='nvim'
+
+alias c='clear'
+
+alias fd='fdfind'
